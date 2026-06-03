@@ -1,0 +1,12 @@
+# Python compilé
+**/__pycache__/
+**/*.pyc
+
+# Médias uploadés
+backend/media/
+
+# Base de données locale
+*.sqlite3
+
+# Variables d'environnement
+.env
